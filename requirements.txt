@@ -1,0 +1,9 @@
+# Minimal dependencies for the experiments and notebooks.
+# The exact environment used for the paper is in environment.yml (Python 3.8, TensorFlow 2.12.0).
+tensorflow==2.12.0
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.9.1
+scikit-learn==1.2.0
+matplotlib==3.7.1
+jupyter
