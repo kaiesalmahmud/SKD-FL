@@ -1,2 +1,6 @@
-__pycache__
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Raw outputs written by experiment scripts (see configs/*.json "result_save_dir").
 /result_*
